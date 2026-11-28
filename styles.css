@@ -1,0 +1,200 @@
+.phd-modal {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.phd-modal-title {
+	margin: 0 0 4px;
+}
+
+.phd-controls {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.phd-control-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.phd-label {
+	min-width: 110px;
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.phd-select {
+	flex: 1;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.phd-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.phd-btn-secondary {
+	cursor: pointer;
+}
+
+.phd-status {
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.phd-annot-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	max-height: 240px;
+	overflow-y: auto;
+	padding-right: 4px;
+}
+
+.phd-annot-item {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	padding: 8px 10px;
+	background: var(--background-secondary);
+}
+
+.phd-annot-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 4px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.phd-color-badge {
+	display: inline-block;
+	padding: 1px 6px;
+	border-radius: 999px;
+	font-weight: 600;
+	color: #111;
+	background: #f5c518;
+}
+
+.phd-color-yellow {
+	background: #f5c518;
+	color: #111;
+}
+
+.phd-color-green {
+	background: #22c55e;
+	color: #111;
+}
+
+.phd-color-blue {
+	background: #3b82f6;
+	color: #fff;
+}
+
+.phd-color-pink {
+	background: #e364a8;
+	color: #111;
+}
+
+.phd-color-purple {
+	background: #8b5cf6;
+	color: #fff;
+}
+
+.phd-color-orange {
+	background: #f08c2b;
+	color: #111;
+}
+
+.phd-color-red {
+	background: #e04f4f;
+	color: #fff;
+}
+
+.phd-color-gray {
+	background: #94a3b8;
+	color: #111;
+}
+
+.phd-annot-text {
+	margin: 0;
+	overflow-wrap: anywhere;
+	font-size: var(--font-ui-small);
+}
+
+.phd-preview-wrap {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.phd-preview-textarea {
+	width: 100%;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	resize: vertical;
+}
+
+.phd-empty-state {
+	margin: 4px 0;
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.phd-pro-card {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	padding: 10px 12px;
+	background: var(--background-secondary);
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.phd-pro-card-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.phd-pro-badge {
+	display: inline-block;
+	padding: 1px 6px;
+	border-radius: 4px;
+	font-size: var(--font-ui-smaller);
+	font-weight: 700;
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.phd-pro-card-title {
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+}
+
+.phd-pro-card-desc {
+	margin: 0;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	overflow-wrap: anywhere;
+}
+
+.phd-pro-card-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 2px;
+}
+
+.phd-pro-upgrade-link {
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+}

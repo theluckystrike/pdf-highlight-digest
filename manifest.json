@@ -1,0 +1,11 @@
+{
+	"id": "pdf-highlight-digest",
+	"name": "PDF Highlight Digest",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Extract embedded PDF highlights, underlines, and notes into structured Markdown digests with page backlinks.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike",
+	"isDesktopOnly": false
+}

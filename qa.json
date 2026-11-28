@@ -1,0 +1,38 @@
+{
+	"shots": [
+		{
+			"feature": "digest-note",
+			"caption": "Generated Markdown digest note with deep page backlinks, color badges, and quote callouts.",
+			"note": "Digest Sample.md",
+			"wait": 800
+		},
+		{
+			"feature": "workbench",
+			"caption": "Interactive Highlight Digest Workbench modal with color filter and live Markdown preview.",
+			"note": "Digest Sample.md",
+			"commands": ["pdf-highlight-digest:open-digest-workbench"],
+			"wait": 800
+		},
+		{
+			"feature": "what-pro",
+			"caption": "What Pro adds modal with interactive in-memory demos for all four Pro features.",
+			"note": "Digest Sample.md",
+			"commands": ["pdf-highlight-digest:what-pro-adds"],
+			"wait": 800
+		},
+		{
+			"feature": "demo",
+			"caption": "Walkthrough of PDF Highlight Digest workbench and generated digest note.",
+			"frames": [
+				{
+					"note": "Digest Sample.md",
+					"hold": 1200
+				},
+				{
+					"commands": ["pdf-highlight-digest:open-digest-workbench"],
+					"hold": 1500
+				}
+			]
+		}
+	]
+}

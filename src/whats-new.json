@@ -1,0 +1,12 @@
+{
+	"id": "pdf-highlight-digest",
+	"name": "PDF Highlight Digest",
+	"version": "1.0.0",
+	"changes": [
+		"Generate structured Markdown digest notes with deep [[File.pdf#page=N]] page backlinks and color badges.",
+		"An interactive Highlight Digest Workbench modal."
+	],
+	"tip": "",
+	"thanks": "Thank you for using PDF Highlight Digest.",
+	"related": []
+}
