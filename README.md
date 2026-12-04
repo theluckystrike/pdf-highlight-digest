@@ -62,7 +62,7 @@ Core PDF annotation parsing, single-file Markdown digest generation with `[[File
 - Re-sync updated PDFs into existing digest notes with atomic vault updates while preserving every commentary note written below each quote.
 - Extract PDF document metadata into structured YAML frontmatter with auto-generated citation keys and BibTeX reference blocks.
 
-Sponsor $5 a month, or $15 once. When you have paid $15 in total, Pro stays on.
+Sponsor $9 a month, or $29 once. When you have paid $29 in total, Pro stays on.
 
 Run `What Pro adds` to test interactive in-memory demos of all four Pro features before sponsoring.
 
@@ -86,7 +86,7 @@ The parser extracts embedded text stored in PDF `/Contents` (and `/RC` rich text
 
 ## Payment, account and network
 
-The core features are free. Pro features need a GitHub Sponsors sponsorship of theluckystrike: $5 a month or more, or $15 once. A total payment of $15 meets the payment requirement for Pro without further payment. Sign-in and the checks below still apply. Your notes stay readable and editable with or without Pro.
+The core features are free. Pro features need a GitHub Sponsors sponsorship of theluckystrike: $9 a month or more, or $29 once. A total payment of $29 meets the payment requirement for Pro without further payment. Sign-in and the checks below still apply. Your notes stay readable and editable with or without Pro.
 
 [One payment turns on Pro in every NoteMods plugin](https://notemods.com/pro/).
 
